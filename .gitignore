@@ -190,3 +190,5 @@ __marimo__/
 
 # Streamlit secrets
 .streamlit/secrets.toml
+# VS Code settings
+.vscode/
