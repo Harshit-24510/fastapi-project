@@ -1,0 +1,6 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python.defaultInterpreterPath": "C:\\Users\\Harshit\\OneDrive\\Desktop\\fastapi-tutorials\\myenv\\Scripts\\python.exe",
+    "python-envs.terminal.autoActivationType": "command"
+}
+// & "C:\Users\Harshit\OneDrive\Desktop\fastapi-tutorials\myenv\Scripts\Activate.ps1"
