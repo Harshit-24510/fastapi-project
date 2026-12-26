@@ -17,7 +17,7 @@ df = (
     pd
     .read_csv(DATA_FILE_PATH)
     .drop_duplicates()
-    .drop(columns=["Name", "model", "edition"], errors="ignore")
+    .drop(columns=["name", "model", "edition"], errors="ignore")
 )
 
 X = df.drop(columns="selling_price")

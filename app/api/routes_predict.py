@@ -1,8 +1,9 @@
 from fastapi import APIRouter, Request, Depends
+# pyrefly: ignore[missing-import]
 from pydantic import BaseModel
 
-from app.core.dependencies import get_api_key, get_current_user, get_model_service
-from app.services.model_service import predict_Car_price, predict_car_price
+from app.core.dependencies import get_api_key, get_current_user
+from app.services.model_service import predict_car_price
 router=APIRouter()
 
 
@@ -14,7 +15,7 @@ class CarFeatures(BaseModel):
     seller_type:str
     transmission:str
     km_driven:float
-    compmileage_mpgany:float
+    mileage_mpg:float
     engine_cc:float
     torque_nm:float
     max_power_bhp:float

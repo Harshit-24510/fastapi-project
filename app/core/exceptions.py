@@ -4,7 +4,7 @@ from fastapi.exceptions import RequestValidationError
 
 
 def register_exception_handlers(app: FastAPI):
-    @app.add_exception_handler(Exception)
+    @app.exception_handler(Exception)
     async def unhandled_exception_handler(request: Request, exc: Exception):
         return JSONResponse(
             status_code=500,

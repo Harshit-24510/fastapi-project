@@ -11,7 +11,7 @@ def predict_car_price(input_data:dict):
     
     input_df=pd.DataFrame([input_data])
     prediction=model.predict(input_df)
-    result={"predicted_price":prediction[0]}
+    result={"predicted_price":float(prediction[0])}
     
     set_cached_prediction(str(input_data),result)
     
